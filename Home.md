@@ -1,0 +1,1 @@
+Welcome to a wiki that is made because i had  to
