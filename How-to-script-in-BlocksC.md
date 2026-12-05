@@ -31,6 +31,7 @@ The fun part, First open BlocksC, in the terminal
 You WILL See a SDL Error message.
 this does not matter
 
+[note in v7 this changed to a diff message]
 <img width="771" height="64" alt="image" src="https://github.com/user-attachments/assets/5ab0f81a-9922-4211-b7ed-90d99bf159d6" />
 
 Now, all you gotta do is hit the play/run button
